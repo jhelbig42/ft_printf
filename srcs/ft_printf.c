@@ -66,7 +66,7 @@ int	ft_printf(const char *format, ...)
 	va_end(ap);
 	return (count);
 }
-/*
+
 int	main(void)
 {
 	int	count;
@@ -90,4 +90,4 @@ int	main(void)
 	void *ptr1 = NULL;
 	ft_printf("pointer % world\n", 3126546346562);
 	printf("pointer % world\n", 3126546346562);
-} */
+} 
