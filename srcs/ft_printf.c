@@ -67,27 +67,12 @@ int	ft_printf(const char *format, ...)
 	return (count);
 }
 
+/*
 int	main(void)
 {
-	int	count;
-	count = ft_printf("", 42, 7);
-	ft_printf("chars are %d\n", count);
-	count = printf("", 42, 7);
-	printf("chars are %d\n", count);
 	
 	ft_printf("number %d, char %c, hex %x, HEX %X\n", 42, '\0', 42, 42);
 	printf("number %d, char %c, hex %x, HEX %X\n", 42, '\0', 42, 42);
 	
-	void *ptr = "wordl";
-	ft_printf("pointer %c\n", ptr);
-	printf("pointer %c\n", ptr);
-	void *ptr2 = "wordl";
-	ft_printf("pointer %p\n", ptr2);
-	printf("pointer %p\n", ptr2);
-	ft_printf("%d % \n", 10);	
-	printf("----\n");
-	
-	void *ptr1 = NULL;
-	ft_printf("pointer % world\n", 3126546346562);
-	printf("pointer % world\n", 3126546346562);
 } 
+*/
